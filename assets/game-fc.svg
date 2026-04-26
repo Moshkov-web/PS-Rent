@@ -1,0 +1,25 @@
+<svg width="720" height="900" viewBox="0 0 720 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="900" rx="44" fill="url(#bg)"/>
+  <rect x="24" y="24" width="672" height="852" rx="30" stroke="rgba(255,255,255,0.12)"/>
+  <circle cx="160" cy="154" r="150" fill="url(#glow)" fill-opacity="0.85"/>
+  <path d="M532 188C470 228 434 304 428 394C424 454 442 546 500 626" stroke="#9BE7FF" stroke-width="18" stroke-linecap="round"/>
+  <path d="M270 744C306 660 324 590 330 518C336 438 326 364 292 278" stroke="#ECF7FF" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="301" cy="248" r="50" fill="#ECF7FF"/>
+  <path d="M237 372C264 327 314 300 366 300C403 300 438 313 466 339L399 431L237 372Z" fill="#0C1428"/>
+  <path d="M361 430L454 507L410 720H266L236 544L361 430Z" fill="#F6FBFF"/>
+  <path d="M230 480L124 592" stroke="#9BE7FF" stroke-width="26" stroke-linecap="round"/>
+  <path d="M474 474L584 578" stroke="#9BE7FF" stroke-width="26" stroke-linecap="round"/>
+  <text x="58" y="788" fill="#F3F8FF" font-family="Arial, sans-serif" font-size="78" font-weight="700">EA SPORTS FC</text>
+  <text x="58" y="844" fill="#9CB4D1" font-family="Arial, sans-serif" font-size="28">Football nights and tournament battles</text>
+  <defs>
+    <linearGradient id="bg" x1="44" y1="48" x2="638" y2="862" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1D325A"/>
+      <stop offset="0.55" stop-color="#101A31"/>
+      <stop offset="1" stop-color="#09111F"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(160 154) rotate(90) scale(150)">
+      <stop stop-color="#78E5FF"/>
+      <stop offset="1" stop-color="#78E5FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>

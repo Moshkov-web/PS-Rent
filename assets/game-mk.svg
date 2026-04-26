@@ -1,0 +1,22 @@
+<svg width="720" height="900" viewBox="0 0 720 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="900" rx="44" fill="url(#bg)"/>
+  <rect x="24" y="24" width="672" height="852" rx="30" stroke="rgba(255,255,255,0.12)"/>
+  <circle cx="504" cy="142" r="154" fill="url(#glow)" fill-opacity="0.8"/>
+  <path d="M376 180C300 244 242 364 226 486C216 560 228 642 280 736" stroke="#D2B7FF" stroke-width="18" stroke-linecap="round"/>
+  <path d="M422 210C464 280 482 362 476 456C470 558 426 648 336 728" stroke="#F6F0FF" stroke-width="18" stroke-linecap="round"/>
+  <path d="M350 256L418 404L520 436L432 486L450 610L350 546L250 610L268 486L180 436L282 404L350 256Z" fill="#F6F0FF"/>
+  <path d="M174 662C248 612 292 580 350 580C408 580 458 614 530 662" stroke="#D2B7FF" stroke-width="20" stroke-linecap="round"/>
+  <text x="58" y="788" fill="#F3F0FF" font-family="Arial, sans-serif" font-size="78" font-weight="700">MORTAL KOMBAT</text>
+  <text x="58" y="844" fill="#A89BC9" font-family="Arial, sans-serif" font-size="28">Fast rematches and loud finishing moves</text>
+  <defs>
+    <linearGradient id="bg" x1="74" y1="48" x2="626" y2="852" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2C245C"/>
+      <stop offset="0.58" stop-color="#171437"/>
+      <stop offset="1" stop-color="#090D1F"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(504 142) rotate(90) scale(154)">
+      <stop stop-color="#8F7DFF"/>
+      <stop offset="1" stop-color="#8F7DFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>

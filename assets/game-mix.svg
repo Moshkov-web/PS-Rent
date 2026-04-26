@@ -1,0 +1,25 @@
+<svg width="720" height="900" viewBox="0 0 720 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="900" rx="44" fill="url(#bg)"/>
+  <rect x="24" y="24" width="672" height="852" rx="30" stroke="rgba(255,255,255,0.12)"/>
+  <circle cx="350" cy="148" r="156" fill="url(#glow)" fill-opacity="0.84"/>
+  <rect x="124" y="214" width="472" height="290" rx="38" fill="#0A1224" stroke="#3C5A83" stroke-width="8"/>
+  <path d="M188 358C232 324 286 306 350 306C414 306 468 324 512 358" stroke="#9BE7FF" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="262" cy="402" r="28" fill="#7D7BFF"/>
+  <circle cx="438" cy="402" r="28" fill="#2ED0FF"/>
+  <path d="M252 578C294 534 326 514 362 514C398 514 432 534 474 578" stroke="#F1F7FF" stroke-width="22" stroke-linecap="round"/>
+  <path d="M204 640L288 586" stroke="#9BE7FF" stroke-width="20" stroke-linecap="round"/>
+  <path d="M516 640L432 586" stroke="#7D7BFF" stroke-width="20" stroke-linecap="round"/>
+  <text x="58" y="776" fill="#F0F7FF" font-family="Arial, sans-serif" font-size="74" font-weight="700">UFC / GTA / CO-OP</text>
+  <text x="58" y="834" fill="#9CB4D1" font-family="Arial, sans-serif" font-size="28">Mix fight nights, open world and couch co-op</text>
+  <defs>
+    <linearGradient id="bg" x1="58" y1="42" x2="652" y2="856" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17314C"/>
+      <stop offset="0.58" stop-color="#0F1A2F"/>
+      <stop offset="1" stop-color="#070D1A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(350 148) rotate(90) scale(156)">
+      <stop stop-color="#4EDBFF"/>
+      <stop offset="1" stop-color="#4EDBFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
